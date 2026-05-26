@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-labelledby="title">
+  <title id="title">Indian college courtyard</title>
+  <rect width="1200" height="720" fill="#eef7ff"/>
+  <circle cx="980" cy="135" r="70" fill="#ffd166" opacity=".8"/>
+  <rect y="520" width="1200" height="200" fill="#e6efe9"/>
+  <rect x="120" y="190" width="960" height="350" rx="14" fill="#fff8ef"/>
+  <rect x="170" y="245" width="180" height="210" fill="#f1c27d"/>
+  <rect x="405" y="245" width="180" height="210" fill="#f1c27d"/>
+  <rect x="640" y="245" width="180" height="210" fill="#f1c27d"/>
+  <rect x="875" y="245" width="155" height="210" fill="#f1c27d"/>
+  <rect x="95" y="500" width="1010" height="55" fill="#1b8a78"/>
+  <path d="M90 188h1020l-130-95H220z" fill="#105593"/>
+  <rect x="520" y="365" width="160" height="190" rx="70" fill="#26384d"/>
+  <path d="M155 620h890" stroke="#9fb4c9" stroke-width="28" stroke-linecap="round"/>
+</svg>

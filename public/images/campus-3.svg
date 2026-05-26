@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-labelledby="title">
+  <title id="title">University academic block</title>
+  <rect width="1200" height="720" fill="#f7fbff"/>
+  <rect y="560" width="1200" height="160" fill="#edf3ed"/>
+  <rect x="205" y="155" width="790" height="410" rx="12" fill="#e9eef5"/>
+  <rect x="255" y="215" width="120" height="95" rx="5" fill="#1468b8" opacity=".72"/>
+  <rect x="430" y="215" width="120" height="95" rx="5" fill="#1468b8" opacity=".72"/>
+  <rect x="650" y="215" width="120" height="95" rx="5" fill="#1468b8" opacity=".72"/>
+  <rect x="825" y="215" width="120" height="95" rx="5" fill="#1468b8" opacity=".72"/>
+  <rect x="255" y="355" width="120" height="95" rx="5" fill="#1468b8" opacity=".72"/>
+  <rect x="825" y="355" width="120" height="95" rx="5" fill="#1468b8" opacity=".72"/>
+  <rect x="498" y="355" width="205" height="210" rx="8" fill="#172033"/>
+  <rect x="160" y="545" width="880" height="48" fill="#105593"/>
+  <path d="M170 155h860L600 55z" fill="#1b8a78"/>
+  <path d="M240 650c120-55 210-55 330 0s210 55 330 0" fill="none" stroke="#b7cfbf" stroke-width="24" stroke-linecap="round"/>
+</svg>
